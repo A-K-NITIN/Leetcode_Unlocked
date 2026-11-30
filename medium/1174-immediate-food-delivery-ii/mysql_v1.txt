@@ -1,0 +1,7 @@
+# Pushed: 2026-11-30 10:34:44 UTC
+# Difficulty: Medium
+# Runtime: 1103 ms
+# Memory: 0B
+
+# Write your MySQL query statement below
+select round(sum(case when d.order_date=d.customer_pref_delivery_date then 1 else 0 end )/sum(case when 1=1 then 1 else 1 end )*100,2) as immediate_percentage from Delivery  as d where d.order_date = (select min(c.order_date) from Delivery  as c where d.customer_id = c.customer_id )  order by d.order_date 
