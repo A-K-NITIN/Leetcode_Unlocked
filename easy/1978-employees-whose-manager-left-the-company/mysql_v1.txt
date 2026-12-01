@@ -1,0 +1,7 @@
+# Pushed: 2026-12-01 10:05:56 UTC
+# Difficulty: Easy
+# Runtime: 321 ms
+# Memory: 0B
+
+# Write your MySQL query statement below
+select a.employee_id from Employees as a left join Employees as b on(b.employee_id=a.manager_id ) where a.salary<30000 and b.employee_id is null and a.manager_id is not null order by a.employee_id ;
