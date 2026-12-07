@@ -1,0 +1,7 @@
+# Pushed: 2026-12-07 07:05:07 UTC
+# Difficulty: Easy
+# Runtime: 339 ms
+# Memory: 0B
+
+# Write your MySQL query statement below
+select (select * from MyNumbers group by num  having count(num)=1 order by num desc limit 1 ) as num
