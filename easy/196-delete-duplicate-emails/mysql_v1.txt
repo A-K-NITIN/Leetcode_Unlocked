@@ -1,0 +1,7 @@
+# Pushed: 2026-12-07 07:29:21 UTC
+# Difficulty: Easy
+# Runtime: 438 ms
+# Memory: 0B
+
+# Write your MySQL query statement below
+delete from Person where id not in (select * from (select min(id) from Person group by email)as b)
