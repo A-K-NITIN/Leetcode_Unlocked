@@ -1,0 +1,7 @@
+# Pushed: 2026-12-07 06:28:09 UTC
+# Difficulty: Easy
+# Runtime: 443 ms
+# Memory: 0B
+
+# Write your MySQL query statements
+select teacher_id,count(distinct subject_id )as cnt from Teacher group by teacher_id;
