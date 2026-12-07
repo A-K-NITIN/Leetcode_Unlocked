@@ -1,0 +1,7 @@
+# Pushed: 2026-12-07 09:34:33 UTC
+# Difficulty: Easy
+# Runtime: 472 ms
+# Memory: 0B
+
+# Write your MySQL query statement below
+select  b.employee_id ,b.name, count(b.name)as reports_count,round(avg(a.age),0) as average_age from Employees a inner join Employees as b on (a.reports_to=b.employee_id) group by a.reports_to order by a.reports_to
