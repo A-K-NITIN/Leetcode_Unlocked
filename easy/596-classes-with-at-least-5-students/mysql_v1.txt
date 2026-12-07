@@ -1,0 +1,7 @@
+# Pushed: 2026-12-07 06:41:07 UTC
+# Difficulty: Easy
+# Runtime: 254 ms
+# Memory: 0B
+
+# Write your MySQL query statement below
+select class from Courses group by class having count(student)>=5
