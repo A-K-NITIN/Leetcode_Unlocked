@@ -1,0 +1,8 @@
+# Pushed: 2026-12-07 09:03:13 UTC
+# Difficulty: Medium
+# Runtime: 515 ms
+# Memory: 0B
+
+-- # Write your MySQL query statement below
+select customer_id from Customer group by customer_id  having count(distinct product_key)=(select count(distinct product_key ) from Product)
+-- select * from Customer order by customer_id 
