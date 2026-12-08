@@ -1,0 +1,7 @@
+# Pushed: 2026-12-08 08:53:44 UTC
+# Difficulty: Easy
+# Runtime: 428 ms
+# Memory: 0B
+
+# Write your MySQL query statement below
+select x,y,z,(case when x+y>z and x+z>y and z+y>x then 'Yes'else 'No' end) as triangle from Triangle 
